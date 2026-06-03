@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+.env.example
+
+# Database
+*.db
+*.db-journal
+
+# Project specific
+temp_uploads/
+err_utf8.txt
+err.txt
+out.txt
+flake8_errors*.txt
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
+
+# Linting
+.flake8

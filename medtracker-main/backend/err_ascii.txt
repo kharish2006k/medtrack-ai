@@ -1,0 +1,196 @@
+Tables mapped: ['dose_logs', 'medications', 'users']
+Session Direct: [(1, 'Demo User', 'demo@medtrack.ai')]
+python : Traceback 
+(most recent call 
+last):
+At line:1 char:1
++ python testdb.py > 
+err.txt 2>&1; cat 
+err.txt
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (Traceback (mo   
+ st recent call las    
+t)::String) [], Re    
+moteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+  File 
+"C:\Users\Saravana vel\
+AppData\Roaming\Python\
+Python39\site-packages\
+sqlalchemy\engine\base.
+py", line 1967, in 
+_exec_single_context
+    self.dialect.do_exe
+cute(
+  File 
+"C:\Users\Saravana vel\
+AppData\Roaming\Python\
+Python39\site-packages\
+sqlalchemy\engine\defau
+lt.py", line 952, in 
+do_execute
+    cursor.execute(stat
+ement, parameters)
+sqlite3.OperationalErro
+r: no such column: 
+users.role
+
+The above exception 
+was the direct cause 
+of the following 
+exception:
+
+Traceback (most recent 
+call last):
+  File 
+"C:\Users\Saravana vel\
+OneDrive\Documents\medi
+cation-tracker\backend\
+testdb.py", line 9, in 
+<module>
+    print("ORM:", 
+db.query(User).all())
+  File 
+"C:\Users\Saravana vel\
+AppData\Roaming\Python\
+Python39\site-packages\
+sqlalchemy\orm\query.py
+", line 2704, in all
+    return 
+self._iter().all()  # 
+type: ignore
+  File 
+"C:\Users\Saravana vel\
+AppData\Roaming\Python\
+Python39\site-packages\
+sqlalchemy\orm\query.py
+", line 2857, in _iter
+    result: Union[Scala
+rResult[_T], 
+Result[_T]] = 
+self.session.execute(
+  File 
+"C:\Users\Saravana vel\
+AppData\Roaming\Python\
+Python39\site-packages\
+sqlalchemy\orm\session.
+py", line 2351, in 
+execute
+    return 
+self._execute_internal(
+  File 
+"C:\Users\Saravana vel\
+AppData\Roaming\Python\
+Python39\site-packages\
+sqlalchemy\orm\session.
+py", line 2249, in 
+_execute_internal
+    result: 
+Result[Any] = compile_s
+tate_cls.orm_execute_st
+atement(
+  File 
+"C:\Users\Saravana vel\
+AppData\Roaming\Python\
+Python39\site-packages\
+sqlalchemy\orm\context.
+py", line 306, in 
+orm_execute_statement
+    result = 
+conn.execute(
+  File 
+"C:\Users\Saravana vel\
+AppData\Roaming\Python\
+Python39\site-packages\
+sqlalchemy\engine\base.
+py", line 1419, in 
+execute
+    return meth(
+  File 
+"C:\Users\Saravana vel\
+AppData\Roaming\Python\
+Python39\site-packages\
+sqlalchemy\sql\elements
+.py", line 527, in 
+_execute_on_connection
+    return connection._
+execute_clauseelement(
+  File 
+"C:\Users\Saravana vel\
+AppData\Roaming\Python\
+Python39\site-packages\
+sqlalchemy\engine\base.
+py", line 1641, in 
+_execute_clauseelement
+    ret = 
+self._execute_context(
+  File 
+"C:\Users\Saravana vel\
+AppData\Roaming\Python\
+Python39\site-packages\
+sqlalchemy\engine\base.
+py", line 1846, in 
+_execute_context
+    return self._exec_s
+ingle_context(
+  File 
+"C:\Users\Saravana vel\
+AppData\Roaming\Python\
+Python39\site-packages\
+sqlalchemy\engine\base.
+py", line 1986, in 
+_exec_single_context
+    self._handle_dbapi_
+exception(
+  File 
+"C:\Users\Saravana vel\
+AppData\Roaming\Python\
+Python39\site-packages\
+sqlalchemy\engine\base.
+py", line 2363, in 
+_handle_dbapi_exception
+    raise sqlalchemy_ex
+ception.with_traceback(
+exc_info[2]) from e
+  File 
+"C:\Users\Saravana vel\
+AppData\Roaming\Python\
+Python39\site-packages\
+sqlalchemy\engine\base.
+py", line 1967, in 
+_exec_single_context
+    self.dialect.do_exe
+cute(
+  File 
+"C:\Users\Saravana vel\
+AppData\Roaming\Python\
+Python39\site-packages\
+sqlalchemy\engine\defau
+lt.py", line 952, in 
+do_execute
+    cursor.execute(stat
+ement, parameters)
+sqlalchemy.exc.Operatio
+nalError: (sqlite3.Oper
+ationalError) no such 
+column: users.role
+[SQL: SELECT users.id 
+AS users_id, 
+users.name AS 
+users_name, 
+users.email AS 
+users_email, 
+users.role AS 
+users_role, users.linke
+d_patient_id AS users_l
+inked_patient_id 
+FROM users]
+(Background on this 
+error at: https://sqlal
+che.me/e/20/e3q8)
